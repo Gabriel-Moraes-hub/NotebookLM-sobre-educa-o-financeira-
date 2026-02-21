@@ -1,6 +1,7 @@
-Um notebook ou caderno sobre educação financeira pode servir como guia prático para sair das dívidas, criar reserva de emergência e desenvolver hábitos financeiros saudáveis.
-Objetivos principais
-O material deve introduzir os conceitos básicos de finanças pessoais e estimular mudanças de comportamento financeiro, incluindo:
+Este notebook sobre educação financeira tem a intenção de servir como guia prático para sair das dívidas, criar reserva de emergência e desenvolver hábitos financeiros saudáveis.
+
+O material tem como fim, a introdução dos conceitos básicos de finanças pessoais e estimular mudanças de comportamento financeiro, incluindo:
+
 Sair das dívidas: estratégias para priorizar pagamentos, renegociar contratos e evitar novos endividamentos.
 
 Criar uma reserva de emergência: orientar sobre a importância de ter dinheiro guardado para imprevistos, recomendando geralmente de 3 a 6 meses de despesas básicas.
